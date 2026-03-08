@@ -1,0 +1,38 @@
+# Keil / ARM Compiler outputs
+*/MDK-ARM/RTE/
+*/MDK-ARM/*.uvguix.*
+*/MDK-ARM/*.scvd
+*/MDK-ARM/*.dep
+*/MDK-ARM/DebugConfig/
+*/MDK-ARM/Listings/
+*/MDK-ARM/Objects/
+*.axf
+*.build_log.htm
+*.crf
+*.d
+*.hex
+*.htm
+*.iex
+*.lnp
+*.lst
+*.map
+*.o
+*.sct
+*.tra
+
+
+
+# Ignore template files
+*hal_timebase_*_template.c
+*hal_msp_template.c
+*stm32f4xx_hal_msp_template.c
+
+# IDE folders
+.settings/
+.project
+.cproject
+.mxproject
+
+# OS metadata
+.DS_Store
+Thumbs.db
