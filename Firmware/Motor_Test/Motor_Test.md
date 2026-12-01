@@ -31,7 +31,3 @@ Issues Encountered
 2. No response first time
    - Cause: Signal ground missing
    - Solution: Connected ESC black to STM32 GND
-
-Next Steps
-- Test all 4 motors
-- Verify rotation directions
