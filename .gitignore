@@ -36,3 +36,16 @@
 # OS metadata
 .DS_Store
 Thumbs.db
+*.o
+*.d
+*.axf
+*.hex
+*.map
+*.htm
+*.lnp
+*.crf
+*.dep
+Objects/
+Listings/
+*.uvguix.*
+*.uvoptx
