@@ -40,7 +40,7 @@ Goal: Read the MPU6050 over I2C, calibrate its offsets and stream the corrected 
 - Az is close to 0 g after calibration. 
 - Gx was still about 2.8 deg/s in the first lines after calibration. 
 
-![MPU6050 serial output](../../Images/fig3_18_imu_serial_data.jpg)
+video demonstration link-(https://drive.google.com/file/d/18r92qxSppIZ-Mh_LTe5AHoCfvWIsPfrc/view?usp=drive_link)
 
 ## Issues Encountered
 
