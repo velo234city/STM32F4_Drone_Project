@@ -31,10 +31,12 @@ Undergraduate thesis project, Hainan Normal University, Department of Automation
 
 ## Pictures
 
-![PWM signal on oscilloscope](Images/fig3_13_pwm_oscilloscope.jpg)
-![IMU serial output](Images/fig3_18_imu_serial_data.jpg)
-![ESP32-CAM serial log](Images/fig4_3_esp32cam_serial_monitor.jpg)
-![FOC demo setup](Images/fig2_12_foc_demo_setup.png)
+![PWM signal on oscilloscope](Images/PWM_signal.jpg)
+![IMU serial output](Images/Serial_monitor_Result.jpg)
+![ESP32-CAM serial log](Images/Camera_calibiration.jpg)
+![Custom PCB](Images/Custom_pcb%20board.jpg)
+![Quadcopter](Images/drone_pic.jpg)
+![RoboMaster board](Images/RoboMaster_Development_board_TypeC.jpg)
 
 ## Demo video
 
