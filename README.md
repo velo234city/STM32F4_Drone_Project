@@ -1,0 +1,55 @@
+# UAV with BLDC Motor Control for Smart Surveillance
+
+Undergraduate thesis project, Hainan Normal University, Department of Automation (2026).
+
+**Goal:** a quadcopter with BLDC motor control and camera-based surveillance.
+
+**Status:** the drone was built and bench-tested, but it did not fly, and object detection was not implemented. The hardware stayed at my university in China, so the results here come from the original test sessions.
+
+## What I did
+
+| Part | Result |
+|---|---|
+| PWM for ESC (STM32F411 Black Pill) | 50 Hz, 1-2 ms signal from TIM3, checked on an oscilloscope (1500 us = 7.5% expected, 7.52% measured) |
+| IMU calibration (MPU6050) | Gyro and accelerometer offset calibration, values printed over UART |
+| FOC demo | RoboMaster board sends current commands over CAN to a DJI C620 ESC and M3508 motor. The FOC loop runs inside the ESC |
+| Custom PCB | STM32 Black Pill carrier board with the MPU6050 |
+| Quadcopter build | F450 frame, four 2212 920KV motors, LittleBee 30A ESCs, RoboMaster board as flight controller, DR16 RC link |
+| ESP32-CAM | Camera setup (QVGA JPEG), Wi-Fi and ThingsBoard telemetry |
+
+## What I did not do
+
+- Flight and hover tests (the PID gains are untuned starting values)
+- Object detection and the link to the flight controller
+- Sensor fusion (no complementary or Kalman filter)
+
+## Problems I solved
+
+- **ESC would not start at 1100 us.** It started reliably at about 1275 us.
+- **ESP32-CAM was unstable.** A 100 uF capacitor on the 5 V line fixed it.
+- **Black Pill could not read the inverted SBUS signal.** I moved the design to the RoboMaster board.
+
+## Pictures
+
+![PWM signal on oscilloscope](Images/fig3_13_pwm_oscilloscope.jpg)
+![IMU serial output](Images/fig3_18_imu_serial_data.jpg)
+![ESP32-CAM serial log](Images/fig4_3_esp32cam_serial_monitor.jpg)
+![FOC demo setup](Images/fig2_12_foc_demo_setup.png)
+
+## Demo video
+
+[Watch the demo video]-(https://drive.google.com/file/d/18r92qxSppIZ-Mh_LTe5AHoCfvWIsPfrc/view?usp=drive_link)
+
+## Folders
+
+- [Firmware/Motor_Test](Firmware/Motor_Test): PWM and ESC test (Keil)
+- [Firmware/Imu_Test](Firmware/Imu_Test): MPU6050 calibration (Keil)
+- [Firmware/Core](Firmware/Core): shared motor and IMU code
+- [ESP32_CAM](ESP32_CAM): camera, Wi-Fi and ThingsBoard code (PlatformIO)
+- [Images](Images): photos and test screenshots
+
+## Notes
+
+- Remove propellers before any motor test.
+- Wi-Fi and ThingsBoard values in the ESP32 code are placeholders. Add your own.
+- Open the Keil projects from the `MDK-ARM` folders. The `Drivers` folder can be recreated from the `.ioc` file with STM32CubeMX.
