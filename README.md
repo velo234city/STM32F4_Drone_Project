@@ -6,7 +6,7 @@ Undergraduate thesis project, Hainan Normal University, Department of Automation
 
 **Status:** the drone was built and bench-tested, but it did not fly, and object detection was not implemented. The hardware stayed at my university in China, so the results here come from the original test sessions.
 
-## What I did
+## Completed works of the projects
 
 | Part | Result |
 |---|---|
@@ -17,13 +17,13 @@ Undergraduate thesis project, Hainan Normal University, Department of Automation
 | Quadcopter build | F450 frame, four 2212 920KV motors, LittleBee 30A ESCs, RoboMaster board as flight controller, DR16 RC link |
 | ESP32-CAM | Camera setup (QVGA JPEG), Wi-Fi and ThingsBoard telemetry |
 
-## What I did not do
+## Future works
 
 - Flight and hover tests (the PID gains are untuned starting values)
 - Object detection and the link to the flight controller
 - Sensor fusion (no complementary or Kalman filter)
 
-## Problems I solved
+## Problems encountered and their solutions
 
 - **ESC would not start at 1100 us.** It started reliably at about 1275 us.
 - **ESP32-CAM was unstable.** A 100 uF capacitor on the 5 V line fixed it.
