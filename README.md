@@ -32,11 +32,35 @@ Undergraduate thesis project, Hainan Normal University, Department of Automation
 ## Pictures
 
 ![PWM signal on oscilloscope](Images/PWM_signal.jpg)
+
+
+PWM signal view fig.1.
+
 ![IMU serial output](Images/Serial_monitor_Result.jpg)
+
+
+Data viewed in serial monitor fig.2
+
 ![ESP32-CAM serial log](Images/Camera_calibiration.jpg)
+
+
+ESP-CAM status in serial terminal fig.3
+
 ![Custom PCB](Images/Custom_pcb%20board.jpg)
+
+
+Custom PCB board fig.4
+
+
 ![Quadcopter](Images/drone_pic.jpg)
+
+
+UAV PIcture fig.5
+
 ![RoboMaster board](Images/RoboMaster_Development_board_TypeC.jpg)
+
+
+Robomaster board fig.6
 
 ## Demo video
 
